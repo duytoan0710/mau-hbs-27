@@ -1,0 +1,5 @@
+{
+  "name": "Mẫu HBS 27",
+  "description": "A React application to display a digital version of a Vietnamese primary school report card (Học bạ số tiểu học), structured to resemble a multi-page PDF document.",
+  "requestFramePermissions": []
+}
